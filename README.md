@@ -5,6 +5,8 @@
 ##home page 
 The key components of the project are the renderer.jsx file which contains the key react elements for global elements which need to be accessed by a variety of functions that are not always in the same page and define
 the core way that the app is displayed to the user. The bulk of the app is contained within the home.jsx page which contains the UI components that the user will spend most of their time interacting with including a spinning disk animation which is done entirely in css and took quite a bit of time to make as im not very familiar with css animations. This page allows the user to pause,play,skip,like and fetch a new **random** radio station. due to the very large number of radio stations in the API some stations wont have a valid URL or may throw an error when attempted to play. In this case the user can just press skip or the new station button to continue. Generally any station in English has no problem with its URL.
+
+
 <img width="538" height="536" alt="image" src="https://github.com/user-attachments/assets/9b826a82-fd7a-40b1-b952-7f21aa85d552" />
 
 
@@ -12,14 +14,29 @@ the core way that the app is displayed to the user. The bulk of the app is conta
 
 This page contains all stations that the user has favorited to view later and stations can be favorited from the home page and can be deleted both from the home page and the favorites page. The data is stored in an SQLite database in the user's appdata folder.
 
+
+<img width="523" height="534" alt="image" src="https://github.com/user-attachments/assets/ccd5b2c9-eed2-43b7-baa4-f645662e11de" />
+
+
 ##search page:
 
 This page directly queries the radio-browser api as the library used for other pages simplifies things but does not allow for more complex searching with multiple search fields where as the original api does. The user can enter the relevant search
 details they want to use in the fields provided and the backend handles any empty fields and excludes them to avoid anomolous behaviour.
 
+
+<img width="528" height="534" alt="image" src="https://github.com/user-attachments/assets/6355f37f-6b93-4084-877f-fe3bef06d80c" />
+
+
+
+
 ##recent page:
 
 this page stores all the stations recently visited by the user  and allows the user to go back to them if they choose. it utilizes some shared functions and variables from the radio-context file and the radioCard component. The data is stored in an SQLite database in the user's appdata folder.
+
+<img width="519" height="466" alt="image" src="https://github.com/user-attachments/assets/3195d4da-8f27-4ed3-b002-0508fd071844" />
+
+
+
 
 ##components:
 
